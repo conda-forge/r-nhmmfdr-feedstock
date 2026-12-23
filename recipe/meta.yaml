@@ -3,7 +3,7 @@
 
 package:
   name: r-nhmmfdr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -11,7 +11,7 @@ source:
   md5: 895809224cccfee3d2d6b4292c90baad
 
 build:
-  number: 1007
+  number: 1008
   rpaths:
     - lib/R/lib/
     - lib/
